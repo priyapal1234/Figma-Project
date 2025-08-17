@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Figma Landing Page</title>
+  <link rel="stylesheet" href="code.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#product-section">Product</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li
+        ><a href="#features">About</a></li>
+        <li><a href="#contact" class="nav-login">Contact</a></li>
+      </ul>
+      <a href="#" class="logo">
+        <img url="" width="186px" length="58px" alt="Figma Land Logo" />
+    </a>
+    <div class="social-icons">
+      <a href="https://twitter.com" target="_blank">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/twitter.svg" alt="Twitter" />
+      </a>
+      <a href="https://facebook.com" target="_blank">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" alt="Facebook" />
+      </a>
+      <a href="https://linkedin.com" target="_blank">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" />
+      </a>
+  </div>
+    
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" style="background-image: url('hero_sec.png');">
+    <div class="hero-content">
+      <h1>The best products<br>start with Figma</h1>
+      <p>From designing inspiration to build like a pro, our product will help you create faster.</p>
+      <button class="cta-button">Try For Free</button>
+    </div>
+  </header>
+
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2>Features</h2>
+      <p class="section-description">Most calendars are designed for teams.<br> 
+        Slate is designed for freelancers</p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon blue">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <circle cx="12" cy="12" r="6" fill="currentColor"></circle>
+            </svg>
+          </div>
+          <h3>OpenType features Variable fonts</h3>
+          <p>late helps you see how <br>
+            many more days you need <br>
+            to work to reach your <br>
+            financial goal.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon green">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <path d="M4 12l6 6 10-10" stroke="currentColor" stroke-width="2" fill="none"></path>
+            </svg>
+          </div>
+          <h3>Design with real data</h3>
+          <p>Slate helps you see how <br>
+            many more days you need <br>
+            to work to reach your <br>
+            financial goal.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon purple">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="2"></path>
+            </svg>
+          </div>
+          <h3>Fastest way to take action</h3>
+          <p>Slate helps you see how <br>
+            many more days you need <br>
+            to work to reach your <br>
+            financial goal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="video-section">
+    <div class="container">
+      <div class="video-container" style="position: relative;">
+        <video id="myVideo" controls height="500px" width="800px">
+          <source src="videoplayback.mp4" type="video/mp4">
+        </video>
+        <div class="play-button" id="customPlayButton" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); cursor: pointer;">
+          <svg viewBox="0 0 24 24" width="60" height="60">
+            <path d="M8 5v14l11-7z" fill="#fff"></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    const video = document.getElementById('myVideo');
+    const playButton = document.getElementById('customPlayButton');
+  
+    // When the play button is clicked
+    playButton.addEventListener('click', () => {
+      if (video.paused) {
+        video.play();
+        playButton.style.display = 'none'; // hide the play button
+      } else {
+        video.pause();
+        playButton.style.display = 'block'; // show again if paused
+      }
+    });
+  
+    // When video is clicked directly
+    video.addEventListener('play', () => {
+      playButton.style.display = 'none';
+    });
+  
+    video.addEventListener('pause', () => {
+      playButton.style.display = 'block';
+    });
+  </script>
+  
+  
+
+  <!-- First Product Section -->
+  <!-- First Section: Fastest way to organize -->
+<section id="product" class="product-section">
+  <div class="container">
+    <div class="product-content">
+      <div class="product-text">
+        <h2>Fastest way to<br>organize</h2>
+        <p>
+          Most calendars are designed for teams.<br>
+          Slate is designed for freelancers
+        </p>
+        <button class="cta-button blue">Try For Free</button>
+      </div>
+      <div class="product-image">
+        <img src="https://s3-alpha-sig.figma.com/img/3821/4b86/89aa7a39502e39fd6e8ec90374f97bd4?Expires=1746403200&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=SGN~CO4cSgEVmOZiUeDOj2m0isqlCLwiQX6CSWZcVfXCtFqQ-CMHAM~wONLAVipR~hbtf7zaM~Ytmrwv10YgbGOUggIETBZ1QMO2SGsk~7gLl7kC70tWqIxolq29rrE-gatsk~~dNUQyl1eAIcE9sEm~B0qzY0mfrWr1AMUbxQAcUwUlRbs2whJzLif9aImmK1OFaiKEy-p2Rkx1dKo16PTOQKOP8Buur2F~hZQx4Jwaf9Aje~3Byqt92CkUNb3jN7jGxUjr-ocQBPVO4JkQ3FQr~tvRq5a~ptNdCp8vDYkkl3-iMWKKYhP2KHqgG-JNN8ylb~YF3OgGNejaUbk-ag__" alt="Organized interface">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Second Section: Lightning fast prototyping -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-content">
+      <div class="newsletter-image">
+        <img src="undraw.svg">
+      </div>
+      <div class="newsletter-text">
+        <h4>At your fingertips</h4>
+        <h2>Lightning fast<br>prototyping</h2>
+        <p><strong>Subscribe to our Newsletter</strong><br>
+        Available exclusively on Figmaland</p>
+        <div class="subscribe-form">
+          <input type="email" placeholder="Your Email" />
+          <button class="subscribe-button">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Partners Section -->
+  <section class="partners-section">
+    <div class="container">
+      <h2>Partners</h2>
+      <p class="section-description">
+        Most calendars are designed for teams.<br>
+        Slate is designed for freelancers
+      </p>
+  
+      <div class="partners-grid">
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/2560px-Google_2015_logo.svg.png" alt="Google">
+        </div>
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/2560px-Amazon_logo.svg.png" alt="Amazon">
+        </div>
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/2048px-Microsoft_logo.svg.png" alt="Microsoft">
+        </div>
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/2560px-Uber_logo_2018.svg.png" alt="Uber">
+        </div>
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Dropbox_Icon.svg/2202px-Dropbox_Icon.svg.png" alt="Dropbox">
+        </div>
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/2560px-Google_2015_logo.svg.png" alt="Google">
+        </div>
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/2560px-Uber_logo_2018.svg.png" alt="Uber">
+        </div>
+        <div class="partner-card">
+          <p class="client-name">Client Name</p>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/2560px-Amazon_logo.svg.png" alt="Amazon">
+        </div>
+      </div>
+  
+      <button class="cta-button">Try For Free</button>
+    </div>
+  </section>
+  
+  
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="container">
+      <h2>Testimonials</h2>
+      <div class="testimonial-container">
+        <div class="testimonial" id="testimonial-1">
+          <div class="testimonial-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/2560px-IBM_logo.svg.png" alt="IBM" class="company-logo">
+          </div>
+          <p class="testimonial-text">"Our company used Figma and it was a game-changer for design workflow. We couldn't imagine working any other way now."</p>
+          <div class="testimonial-author">
+            <div class="author-image">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith">
+            </div>
+            <div class="author-info">
+              <h4>John Smith</h4>
+              <p>Design Lead, IBM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-nav">
+        <button class="nav-dot active" data-slide="1"></button>
+        <button class="nav-dot" data-slide="2"></button>
+        <button class="nav-dot" data-slide="3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing-section">
+    <div class="container">
+      <h2>Pricing</h2>
+      <h4 class="section-description" style="font-weight:400;">Most calendars are designed for teams. <br>
+        Slate is designed for freelancers</h4>
+      
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>FREE</h3>
+            <h6 style="font-weight:400;">Organize across all <br>
+              apps by hand</h6>
+            <div class="price">
+              <span class="amount"><h1>0</h1></span>
+              <div class="pricee">
+              <span class="currency">$</span>
+              <span class="period">Per Month</span>
+            </div>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+          </ul>
+          <button class="cta-button outline">Order now</button>
+        </div>
+        
+        <div class="pricing-card featured">
+          <div class="pricing-header">
+            <h3>STANDARD</h3>
+            <h6 style="font-weight:400;">Organize across all <br>
+              apps by hand</h6>
+            <div class="price">
+              <span class="amount"><h1>10</h1></span>
+              <div class="pricee">
+              <span class="currency">$</span>
+              <span class="period">Per Month</span>
+            </div>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+          </ul>
+          <button class="cta-button">Order Now</button>
+        </div>
+        
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>PREMIUM</h3>
+            <h6 style="font-weight:400;">Organize across all <br>
+              apps by hand </h6>
+            <div class="price">
+              <span class="amount"><h1>99</h1></span>
+              <div class="pricee">
+              <span class="currency">$</span>
+              <span class="period">Per Month</span>
+            </div>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+          </ul>
+          <button class="cta-button outline">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p class="section-description">
+        Most calendars are designed for teams.<br>
+        Slate is designed for freelancers
+      </p>
+  
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <form id="contactForm">
+            <h3>Contact Us</h3>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+        
+        <script>
+          document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent form submission
+        
+            alert("Thanks for reaching out with us."); // Show message
+        
+            window.location.href = "code.html"; // Redirect to homepage (change to your actual home page file if different)
+          });
+        </script>
+        
+  
+        <!-- Contact Info -->
+        <div class="contact-info-wrapper">
+          <div class="contact-info">
+            <div class="info-item">
+              <span>📍</span>
+              <p>6386 Spring St undefined Anchorage, Georgia 12473 United States</p>
+            </div>
+            <div class="info-item">
+              <span>📞</span>
+              <p>(843) 555-0130</p>
+            </div>
+            <div class="info-item">
+              <span>✉️</span>
+              <p>willegraham@slate.com</p>
+            </div>
+          </div>
+        
+          <div class="map">
+            <iframe
+              src="https://maps.google.com/maps?q=India&t=&z=4&ie=UTF8&iwloc=&output=embed"
+              frameborder="0"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+        
+          <!-- Social Links -->
+          <div class="social-iconss">
+            <a href="https://twitter.com" target="_blank">
+              <img src="./twitter.png" alt="Twitter" />
+            </a>
+            <a href="https://facebook.com" target="_blank">
+              <img src="./download.png" alt="Facebook" />
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+              <img src="./images.png" alt="LinkedIn" />
+            </a>
+          </div>
+        </div>
+        
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="custom-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>Pages</h4>
+        <ul>
+          <li>Home</li>
+          <li>Features</li>
+          <li>Partners</li>
+          <li>Pricing</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+  
+      <div class="footer-column">
+        <h4>Tomothy</h4>
+        <ul>
+          <li>Eleanor Edwards</li>
+          <li>Ted Robertson</li>
+          <li>Annette Russell</li>
+          <li>Jennie Mckinney</li>
+          <li>Gloria Richards</li>
+        </ul>
+      </div>
+  
+      <div class="footer-column">
+        <h4><span class="highlighted">Jane Black</span></h4>
+        <ul>
+          <li>Philip Jones</li>
+          <li>Product</li>
+          <li>Colleen Russell</li>
+          <li>Marvin Hawkins</li>
+          <li>Bruce Simmmons</li>
+        </ul>
+      </div>
+  
+      <div class="footer-column contact-infoo">
+        <p><span class="icon">📍</span> 7480 Mistwood Hollo</p>
+        <p><span class="icon">📱</span> (239) 555-0108</p>
+        <div class="social-icons">
+          <a href="https://twitter.com" target="_blank">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/twitter.svg" alt="Twitter" />
+          </a>
+          <a href="https://facebook.com" target="_blank">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" alt="Facebook" />
+          </a>
+          <a href="https://linkedin.com" target="_blank">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="code.js"></script>
+</body>
+</html>
